@@ -1,7 +1,7 @@
 {
 	"pack":{
 		"min_format": [84,0],
-		"max_format": [97,1],
+		"max_format": [104,0],
 		"description": "\u00A76\u00A7oResource pack for: \u00A7a\u00A7l\nHook, Line, & Creeper"
 	},
 	"overlays": {
@@ -20,6 +20,11 @@
 				"directory": "26.3",
 				"min_format": [97,1],
 				"max_format": [97,1]
+			},
+			{
+				"directory": "26.4",
+				"min_format": [104,0],
+				"max_format": [104,0]
 			}
 		]
 	}
